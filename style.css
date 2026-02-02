@@ -1,0 +1,480 @@
+@font-face {
+   font-family: "BERNIERDISTRESSED";
+   src: url("/src/BERNIERDISTRESSED-REGULAR.OTF") format("opentype");
+}
+
+body {
+   margin: 0;
+   font-family: "PT Sans", sans-serif;
+   background: #ffffff;
+}
+
+h2,
+h3,
+h4 {
+   font-family: "BERNIERDISTRESSED", sans-serif;
+}
+
+.text-orange {
+   color: #d68861;
+}
+
+.text-primary1 {
+   color: #507ca0;
+}
+
+.main {
+   position: relative;
+   background: url("/src/bg head.jpg") center / cover no-repeat;
+   padding: 150px 0 100px;
+   min-height: 520px;
+}
+
+.main::before {
+   content: "";
+   position: absolute;
+   inset: 0;
+   background: rgba(0, 0, 0, 0.3);
+}
+
+.main-title {
+   font-family: "BERNIERDISTRESSED", sans-serif;
+}
+
+.main-title .line1,
+.main-title .line2 {
+   display: block;
+   width: 430px;
+   line-height: 1.1;
+}
+
+.main-title .line1 {
+   font-size: 82px;
+}
+
+.main-title .line2 {
+   font-size: 64px;
+}
+
+.main-subtitle {
+   font-size: 36px;
+   line-height: 1.2;
+   color: #4f7290;
+}
+
+.main-list {
+   list-style: none;
+   padding-left: 0;
+   margin-top: 1rem;
+}
+
+.main-list li {
+   position: relative;
+   font-size: 1.5rem;
+   padding-left: 25px;
+   margin-bottom: 10px;
+   letter-spacing: 0.5px;
+}
+
+.main-list li::before {
+   content: "•";
+   position: absolute;
+   left: 0;
+   color: orange;
+   font-size: 1.2em;
+}
+
+.btn-gradient {
+   background: linear-gradient(90deg, #e68729 5%, #e45c02 95%);
+   color: white;
+   font-weight: 700;
+   font-size: 1.25rem;
+   border: none;
+   border-radius: 5px;
+   padding: 1rem 1.5rem;
+}
+
+.btn-gradient:hover {
+   background: linear-gradient(90deg, #eb8622 5%, #f06102 95%);
+}
+
+.border-orange-thick {
+   border: 5px solid hsl(27, 100%, 86%);
+}
+
+.info-box {
+   font-size: 1.1rem;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   min-height: 120px;
+   background: url("/src/d.png");
+}
+
+.info-value {
+   font-weight: 600;
+   color: #393a37;
+}
+
+.main-info {
+   position: absolute;
+   left: 50%;
+   transform: translateX(-50%);
+}
+
+.adout {
+   margin: 150px 0;
+}
+
+.adout-left {
+   background: url("/src/bg.jpg") center / cover no-repeat;
+   padding: 60px 50px;
+   min-height: 300px;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   border: 5px solid hsl(27, 100%, 86%);
+   border-right: none;
+}
+
+.adout-left h2 {
+   font-size: 62px;
+   color: #d68861;
+   margin-bottom: 20px;
+}
+
+.adout-left p {
+   font-weight: 550;
+   color: #393a37;
+   font-size: 18px;
+   line-height: 1.5;
+   max-width: 520px;
+}
+
+.about-right {
+   height: 600px;
+   border: 5px solid hsl(27, 100%, 86%);
+}
+
+.about-right img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   display: block;
+}
+
+.materials {
+   margin: 160px 0 120px;
+   color: #4f7290;
+}
+
+.materials p {
+   font-size: 20px;
+   line-height: 1.45;
+   color: #393a37;
+   font-weight: 400;
+}
+
+.materials-title {
+   font-size: 62px;
+   color: #d68861;
+   font-family: "BERNIERDISTRESSED", sans-serif;
+}
+
+.material-item img {
+   max-width: 110px;
+   margin-bottom: 20px;
+}
+
+.materials-line {
+   width: 100%;
+   height: 5px;
+   background: #f1c6a8;
+   margin: 60px 0 30px;
+}
+
+.materials-note {
+   font-size: 20px;
+   color: #393a37;
+   font-weight: 600;
+}
+
+.material-paints {
+   position: relative;
+}
+
+.paints-btn {
+   position: relative;
+   margin-top: 16px;
+   border: 2px solid #9ec3dd;
+   background: #fff;
+   color: #4f7290;
+   padding: 6px 18px;
+   font-size: 13px;
+   font-weight: 600;
+   text-transform: uppercase;
+   border-radius: 20px;
+   transition:
+      background-color 0.25s ease,
+      color 0.25s ease,
+      border-color 0.25s ease;
+   cursor: pointer;
+   z-index: 1;
+}
+
+.paints-btn:hover {
+   background-color: #edfbfe;
+   color: #4d718e;
+   border-color: #507191;
+}
+
+.paints-list {
+   display: none;
+   position: absolute;
+   top: 75%;
+   left: 90%;
+   transform: translateX(-42%);
+   width: 450px;
+   background: #fff;
+   border: 2px solid #9ec3dd;
+   border-radius: 18px;
+   padding: 74px 24px 24px;
+   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+   text-align: left;
+}
+
+.paints-title {
+   position: absolute;
+   top: 8px;
+   left: 22px;
+   font-size: 13px;
+   font-weight: 700;
+   color: #4f7290;
+}
+
+.paints-list ul {
+   margin: 0;
+   padding: 10px;
+   font-size: 16px;
+   color: #2b2b2b;
+}
+
+.paints-list li {
+   margin-bottom: 6px;
+}
+
+.paints-list li::marker {
+   color: #ff7a00;
+}
+
+.tariffs {
+   background: url("/src/bg tarif.jpg") center / cover no-repeat;
+   padding: 80px 0;
+}
+
+.tariffs-title {
+   font-family: "BERNIERDISTRESSED", sans-serif;
+   font-size: 82px;
+   color: #d68861;
+   line-height: 1.1;
+}
+
+.tariff-card {
+   background: #fff;
+   display: flex;
+   flex-direction: column;
+   height: 100%;
+}
+
+.tariff-header {
+   background: #587b97;
+   color: #fff;
+   text-align: center;
+   font-weight: 700;
+   font-size: 18px;
+   padding: 18px 10px;
+   text-transform: uppercase;
+}
+
+.tariff-body {
+   padding: 30px 28px 40px;
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+}
+
+.tariff-card-center .tariff-body {
+   padding-bottom: 90px;
+}
+
+.tariff-img {
+   max-width: 100%;
+   margin-bottom: 20px;
+}
+
+.tariff-list {
+   list-style: none;
+   padding: 0;
+   margin-bottom: 24px;
+   text-align: left;
+}
+
+.tariff-list li {
+   position: relative;
+   padding-left: 18px;
+   margin-bottom: 10px;
+   font-weight: 550;
+   color: #393a37;
+   font-size: 18px;
+   line-height: 1.5;
+   max-width: 520px;
+}
+
+.tariff-list li::before {
+   content: "•";
+   position: absolute;
+   left: 0;
+   color: #ff7a00;
+}
+
+.tariff-old-price {
+   text-decoration: line-through;
+   color: #4f7290;
+   opacity: 0.6;
+   margin-bottom: 4px;
+}
+
+.tariff-price {
+   font-size: 34px;
+   font-weight: 700;
+   color: #4f7290;
+   margin-bottom: 20px;
+}
+
+.tariff-currency {
+   display: flex;
+   gap: 10px;
+   margin-bottom: 24px;
+}
+
+.tariff-currency button {
+   width: 30px;
+   height: 32px;
+   background: #e45c02;
+   color: #fff;
+   border: none;
+   border-radius: 0;
+   cursor: pointer;
+}
+
+.col-md-4:not(:last-child) .tariff-list li:nth-child(3) {
+   text-decoration: line-through;
+   opacity: 0.6;
+}
+
+.tariff-btn {
+   background: linear-gradient(90deg, #e68729 5%, #e45c02 95%);
+   color: #fff;
+   border: none;
+   padding: 14px 50px;
+   font-weight: 700;
+   text-transform: uppercase;
+   border-radius: 5px;
+   font-size: 20px;
+}
+
+.tariff-btn:hover {
+   background: linear-gradient(90deg, #eb8622 5%, #f06102 95%);
+}
+
+.faq {
+   margin-top: 150px;
+}
+
+.faq-title {
+   font-family: "BERNIERDISTRESSED", sans-serif;
+   font-size: 72px;
+   color: #d68861;
+   text-align: center;
+   margin-bottom: 50px;
+}
+
+.faq-item {
+   border: 5px solid hsl(27, 100%, 86%);
+   margin-bottom: 20px;
+   overflow: hidden;
+   transition: all 0.3s ease;
+   max-width: 800px;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: left;
+   background: #fff;
+}
+
+.faq-question {
+   font-size: 18px;
+   font-weight: 600;
+   color: #4f7290;
+   padding: 45px;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   cursor: pointer;
+   transition:
+      color 0.3s ease,
+      border-color 0.3s ease;
+   background: none;
+}
+
+.faq-item.active .faq-question {
+   color: #d68f6a;
+   padding-bottom: 5px;
+   border-color: rgb(255, 216, 184);
+}
+.faq-item.active .faq-answer {
+   padding-top: 5px;
+   padding-bottom: 45px;
+}
+
+.faq-answer {
+   font-size: 16px;
+   color: #393a37;
+   padding-left: 45px;
+   padding-right: 45px;
+
+   line-height: 1.5;
+}
+
+.faq-answer p {
+   font-weight: 550;
+   color: #393a37;
+   font-size: 18px;
+   line-height: 1.5;
+}
+
+.faq-arrow::before {
+   content: "›";
+   display: inline-block;
+   transition:
+      transform 0.3s ease,
+      color 0.3s ease;
+   font-size: 24px;
+}
+
+.faq-item.active .faq-arrow::before {
+   content: "⌄";
+   color: #d68f6a;
+}
+
+.faq-item.active .faq-arrow {
+   transform: rotate(0deg);
+   color: #d68861;
+}
+
+.footer {
+   margin-top: 100px;
+   margin-bottom: 20px;
+   color: #393a37;
+   font-size: 16px;
+   line-height: 1.5;
+}
