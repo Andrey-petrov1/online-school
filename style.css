@@ -1,6 +1,6 @@
 @font-face {
    font-family: "BERNIERDISTRESSED";
-   src: url("/src/BERNIERDISTRESSED-REGULAR.OTF") format("opentype");
+   src: url("src/BERNIERDISTRESSED-REGULAR.OTF") format("opentype");
 }
 
 body {
@@ -25,7 +25,7 @@ h4 {
 
 .main {
    position: relative;
-   background: url("/src/bg head.jpg") center / cover no-repeat;
+   background: url("src/bg head.jpg") center / cover no-repeat;
    padding: 150px 0 100px;
    min-height: 520px;
 }
@@ -108,7 +108,7 @@ h4 {
    flex-direction: column;
    justify-content: center;
    min-height: 120px;
-   background: url("/src/d.png");
+   background: url("src/d.png");
 }
 
 .info-value {
@@ -127,7 +127,7 @@ h4 {
 }
 
 .adout-left {
-   background: url("/src/bg.jpg") center / cover no-repeat;
+   background: url("src/bg.jpg") center / cover no-repeat;
    padding: 60px 50px;
    min-height: 300px;
    display: flex;
@@ -268,7 +268,7 @@ h4 {
 }
 
 .tariffs {
-   background: url("/src/bg tarif.jpg") center / cover no-repeat;
+   background: url("src/bg tarif.jpg") center / cover no-repeat;
    padding: 80px 0;
 }
 
